@@ -41,17 +41,6 @@ forest-game/
 │── game_forest.py
 └── README.md
 ```
-
-## 📚 What I Learned
-
-- Python syntax
-- Variables and data types
-- Conditional statements
-- Loops
-- Functions
-- User input handling
-- Basic game development logic
-
 ## 👩‍💻 Author
 
 **Radwa Ashraf**
